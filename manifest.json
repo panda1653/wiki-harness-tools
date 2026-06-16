@@ -1,0 +1,16 @@
+{
+  "project": "final-wiki-harness",
+  "domain": "AI Agent Harness Patterns",
+  "version": "0.1.0",
+  "sources": [
+    {
+      "title": "sample-agent-harness",
+      "raw_path": "raw/items/sample-agent-harness.md",
+      "wiki_page": "wiki/sources/sample-agent-harness.md",
+      "extract_path": "raw/extracted/sample-agent-harness.txt",
+      "sha256": "497faab7f60826b0e3a87f8a0e37b43462006dbcc6f186a22ce4eec91648532a",
+      "updated_at": "2026-06-16T06:02:29Z"
+    }
+  ],
+  "updated_at": "2026-06-16T06:02:29Z"
+}

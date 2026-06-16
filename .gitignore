@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+
+# Keep the sample source, but avoid accidentally publishing large/private source drops.
+raw/items/*
+!raw/items/sample-agent-harness.md
+
